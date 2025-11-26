@@ -1,0 +1,16 @@
+{
+  "check_interval": 3,
+  "sound_enabled": false,
+  "notification_enabled": true,
+  "microphone_monitor_enabled": true,
+  "process_monitor_enabled": true,
+  "monitored_processes": [
+    "zoom.exe",
+    "Teams.exe",
+    "lark.exe",
+    "wework.exe",
+    "DingTalk.exe"
+  ],
+  "notification_cooldown": 10
+}
+
